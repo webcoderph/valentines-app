@@ -1,0 +1,10 @@
+@import "tailwindcss";
+.input {
+  @apply w-full p-2 border rounded-lg;
+  color: white !important
+}
+
+.btn-primary {
+  @apply w-full bg-pink-500 text-white py-2 rounded-lg hover:bg-pink-600;
+}
+
